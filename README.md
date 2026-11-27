@@ -109,13 +109,6 @@ Este é um protótipo front-end. Para uma versão de produção, seria preciso:
 3. Área do organizador e app de check-in na portaria
 4. Eventos por universidade e filtros por data, curso e preço
 
-## 👥 Equipe
-
-<!-- Preencha com os nomes e papéis -->
-- Gregory Alencar, Front-End
-- Gregory Alencar, Back-End
-- Gregory Alencar, Design
-- 
 ## 📄 Licença
 
 Projeto acadêmico.

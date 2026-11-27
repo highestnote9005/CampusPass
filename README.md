@@ -71,7 +71,7 @@ Não precisa instalar nada.
 
 ```bash
 # 1. Clone o repositório
-git clone <url-do-repositorio>
+git clone https://github.com/highestnote9005/CampusPass.git
 cd CampusPass
 
 # 2. Abra com um servidor estático, por exemplo:
